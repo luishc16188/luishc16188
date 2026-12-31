@@ -1,8 +1,12 @@
+<p align="center">
+  <img src="./assets/tigritos_labs_banner.jpg" alt="Tigritos Labs — AI Automation, Bots & Scrapers" width="100%" />
+</p>
+
 # Luis — Founder of **Tigritos Labs**
 
 > **Building fast Python scrapers, Telegram/Discord bots, and high-converting web tools that save hours and generate revenue.**  
 > 🟢 **Status:** Available for freelance projects & custom automation (24–72h turnaround)  
-> 💬 **Telegram:** [@luishc16188](https://t.me/luishc16188) · 📧 **Email:** [luishc16188@gmail.com](mailto:luishc16188@gmail.com) · 🌐 **Live Demos:** [luishc16188.github.io/tigritos-labs](https://luishc16188.github.io/tigritos-labs/)
+> 💬 **Telegram:** [@luishc16188](https://t.me/luishc16188) · 📧 **Email:** [luishc16188@gmail.com](mailto:luishc16188@gmail.com) · 🌐 **Live Demos:** [tigritos-labs.vercel.app](https://tigritos-labs.vercel.app)
 
 ---
 
@@ -17,9 +21,9 @@
 ### 🚀 Featured Work & Interactive Demos
 | Project | Business Outcome | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **Tigritos Labs Showcase** | Bilingual freelance hub with 3 live interactive demos (Scraper → CSV, Telegram VIP Bot, WhatsApp Catalog). | HTML5, Tailwind CSS, JS | [Live Portfolio](https://luishc16188.github.io/tigritos-labs/) |
-| **Lead Scraper Pipeline** | Turns hours of manual copy-pasting into clean, filter-ready Excel/CSV lead lists in minutes. | Python, Playwright, Pandas | [Try Interactive Demo](https://luishc16188.github.io/tigritos-labs/) |
-| **Telegram VIP & Alerts Bot** | Automates paid channel access, expirations, and real-time notifications 24/7. | Python, Telegram Bot API, SQLite | [Try Interactive Demo](https://luishc16188.github.io/tigritos-labs/) |
+| **Tigritos Labs Showcase** | Bilingual freelance hub with 3 live interactive demos (Scraper → CSV, Telegram VIP Bot, WhatsApp Catalog). | HTML5, Tailwind CSS, JS | [Live Portfolio](https://tigritos-labs.vercel.app) |
+| **Lead Scraper Pipeline** | Turns hours of manual copy-pasting into clean, filter-ready Excel/CSV lead lists in minutes. | Python, Playwright, Pandas | [Try Interactive Demo](https://tigritos-labs.vercel.app) |
+| **Telegram VIP & Alerts Bot** | Automates paid channel access, expirations, and real-time notifications 24/7. | Python, Telegram Bot API, SQLite | [Try Interactive Demo](https://tigritos-labs.vercel.app) |
 
 ---
 
